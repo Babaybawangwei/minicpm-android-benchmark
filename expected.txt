@@ -1,0 +1,22 @@
+KV reuse | 64/64 paired outputs match | correct 48/64 per policy
+  Rebuild vs reuse (mean): 948.2 vs 221.5 ms | -76.64%
+  Totals: 60.685 vs 14.177 s
+  Excluding slowest rebuild pair: -73.85%
+Perfetto | higher runnable share in slower call: 25/28 pairs
+Threads 1 | 8 vs 6 | 128 pairs | 120 hits per setting
+  Median: 209.61 vs 218.83 ms | +4.40%
+  P95: 320.18 vs 254.09 ms | -20.64%
+  Total: -11.34% | passed 5/5 criteria
+  Round P95 change: -52.52%, -11.46%
+Threads 2 | 8 vs 6 | 128 pairs | 120 hits per setting
+  Median: 211.69 vs 225.07 ms | +6.32%
+  P95: 292.57 vs 261.35 ms | -10.67%
+  Total: +4.80% | passed 3/5 criteria
+  Round P95 change: +9.38%, -16.33%
+Selected: 8 threads
+Response 1 | first request 8336.36 ms (separate) | correct 69/100
+  Serial n=100 | median 212.49 ms | P95 673.00 ms | >=500 ms: 8
+  Max T040 3309.26 ms | forward 3285.65 ms (99.29%) | major faults 0
+Response 2 | first request 1196.24 ms (separate) | correct 69/100
+  Serial n=100 | median 176.75 ms | P95 245.06 ms | >=500 ms: 1
+  Max T092 5855.73 ms | forward 5840.52 ms (99.74%) | major faults 0
