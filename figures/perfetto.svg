@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="500" viewBox="0 0 1110 500">
+<title>同题两次前向调用期间的线程运行与排队时长</title>
+<rect width="1110" height="500" fill="#fbfcfd"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="38" y="46" fill="#112E3A" font-weight="700" font-size="25" text-anchor="start">同一句请求在两次前向调用中的线程状态</text>
+<rect x="784.000" y="30.000" width="16.000" height="16" fill="#10756B"/>
+<text x="810" y="45" fill="#476371" font-weight="400" font-size="16" text-anchor="start">运行</text>
+<rect x="878.000" y="30.000" width="16.000" height="16" fill="#DC8834"/>
+<text x="904" y="45" fill="#476371" font-weight="400" font-size="16" text-anchor="start">就绪后等待 CPU</text>
+<text x="39" y="79" fill="#476371" font-weight="400" font-size="16" text-anchor="start">Perfetto 调度记录  /  相同输入、均命中公共前缀  /  线程累计时长（毫秒）</text>
+<text x="144" y="126" fill="#112E3A" font-weight="700" font-size="19" text-anchor="start">第 104 条</text>
+<text x="536" y="126" fill="#112E3A" font-weight="600" font-size="18" text-anchor="end">前向调用 195.13 ms</text>
+<rect x="144.000" y="143.000" width="1.000" height="254" fill="#d3e0e4"/>
+<text x="144.0" y="419" fill="#476371" font-weight="400" font-size="14" text-anchor="middle">0</text>
+<rect x="256.000" y="143.000" width="1.000" height="254" fill="#d3e0e4"/>
+<text x="256.0" y="419" fill="#476371" font-weight="400" font-size="14" text-anchor="middle">200</text>
+<rect x="368.000" y="143.000" width="1.000" height="254" fill="#d3e0e4"/>
+<text x="368.0" y="419" fill="#476371" font-weight="400" font-size="14" text-anchor="middle">400</text>
+<rect x="480.000" y="143.000" width="1.000" height="254" fill="#d3e0e4"/>
+<text x="480.00000000000006" y="419" fill="#476371" font-weight="400" font-size="14" text-anchor="middle">600</text>
+<text x="40" y="165" fill="#476371" font-weight="400" font-size="15" text-anchor="start">调用线程</text>
+<rect x="144.000" y="151.000" width="108.978" height="18" fill="#10756B"/>
+<rect x="252.978" y="151.000" width="0.179" height="18" fill="#DC8834"/>
+<text x="40" y="196" fill="#476371" font-weight="400" font-size="15" text-anchor="start">其他 1</text>
+<rect x="144.000" y="182.000" width="108.634" height="18" fill="#10756B"/>
+<rect x="252.634" y="182.000" width="0.309" height="18" fill="#DC8834"/>
+<text x="40" y="227" fill="#476371" font-weight="400" font-size="15" text-anchor="start">其他 2</text>
+<rect x="144.000" y="213.000" width="107.394" height="18" fill="#10756B"/>
+<rect x="251.394" y="213.000" width="1.473" height="18" fill="#DC8834"/>
+<text x="40" y="258" fill="#476371" font-weight="400" font-size="15" text-anchor="start">其他 3</text>
+<rect x="144.000" y="244.000" width="106.076" height="18" fill="#10756B"/>
+<rect x="250.076" y="244.000" width="2.775" height="18" fill="#DC8834"/>
+<text x="40" y="289" fill="#476371" font-weight="400" font-size="15" text-anchor="start">其他 4</text>
+<rect x="144.000" y="275.000" width="105.055" height="18" fill="#10756B"/>
+<rect x="249.055" y="275.000" width="3.892" height="18" fill="#DC8834"/>
+<text x="40" y="320" fill="#476371" font-weight="400" font-size="15" text-anchor="start">其他 5</text>
+<rect x="144.000" y="306.000" width="103.897" height="18" fill="#10756B"/>
+<rect x="247.897" y="306.000" width="5.029" height="18" fill="#DC8834"/>
+<text x="40" y="351" fill="#476371" font-weight="400" font-size="15" text-anchor="start">其他 6</text>
+<rect x="144.000" y="337.000" width="101.882" height="18" fill="#10756B"/>
+<rect x="245.882" y="337.000" width="7.018" height="18" fill="#DC8834"/>
+<text x="40" y="382" fill="#476371" font-weight="400" font-size="15" text-anchor="start">其他 7</text>
+<rect x="144.000" y="368.000" width="101.728" height="18" fill="#10756B"/>
+<rect x="245.728" y="368.000" width="7.141" height="18" fill="#DC8834"/>
+<text x="648" y="126" fill="#112E3A" font-weight="700" font-size="19" text-anchor="start">第 112 条</text>
+<text x="1040" y="126" fill="#112E3A" font-weight="600" font-size="18" text-anchor="end">前向调用 651.11 ms</text>
+<rect x="648.000" y="143.000" width="1.000" height="254" fill="#d3e0e4"/>
+<text x="648.0" y="419" fill="#476371" font-weight="400" font-size="14" text-anchor="middle">0</text>
+<rect x="760.000" y="143.000" width="1.000" height="254" fill="#d3e0e4"/>
+<text x="760.0" y="419" fill="#476371" font-weight="400" font-size="14" text-anchor="middle">200</text>
+<rect x="872.000" y="143.000" width="1.000" height="254" fill="#d3e0e4"/>
+<text x="872.0" y="419" fill="#476371" font-weight="400" font-size="14" text-anchor="middle">400</text>
+<rect x="984.000" y="143.000" width="1.000" height="254" fill="#d3e0e4"/>
+<text x="984.0" y="419" fill="#476371" font-weight="400" font-size="14" text-anchor="middle">600</text>
+<rect x="648.000" y="151.000" width="363.971" height="18" fill="#10756B"/>
+<rect x="1011.971" y="151.000" width="0.541" height="18" fill="#DC8834"/>
+<rect x="648.000" y="182.000" width="358.130" height="18" fill="#10756B"/>
+<rect x="1006.130" y="182.000" width="6.147" height="18" fill="#DC8834"/>
+<rect x="648.000" y="213.000" width="357.646" height="18" fill="#10756B"/>
+<rect x="1005.646" y="213.000" width="6.640" height="18" fill="#DC8834"/>
+<rect x="648.000" y="244.000" width="354.957" height="18" fill="#10756B"/>
+<rect x="1002.957" y="244.000" width="9.308" height="18" fill="#DC8834"/>
+<rect x="648.000" y="275.000" width="353.342" height="18" fill="#10756B"/>
+<rect x="1001.342" y="275.000" width="10.878" height="18" fill="#DC8834"/>
+<rect x="648.000" y="306.000" width="349.149" height="18" fill="#10756B"/>
+<rect x="997.149" y="306.000" width="15.026" height="18" fill="#DC8834"/>
+<rect x="648.000" y="337.000" width="347.008" height="18" fill="#10756B"/>
+<rect x="995.008" y="337.000" width="17.194" height="18" fill="#DC8834"/>
+<rect x="648.000" y="368.000" width="92.608" height="18" fill="#10756B"/>
+<rect x="740.608" y="368.000" width="271.202" height="18" fill="#DC8834"/>
+<text x="876.20930524" y="382" fill="#34240E" font-weight="700" font-size="14" text-anchor="middle">等待 484.29 ms</text>
+<text x="39" y="464" fill="#476371" font-weight="400" font-size="15" text-anchor="start">各侧按运行时长选取另外 7 个应用线程，同一行可能是不同线程。各段仅表示累计时长，多线程的等待可能重叠。</text>
+</g></svg>
